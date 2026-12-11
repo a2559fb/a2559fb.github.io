@@ -66,7 +66,7 @@ dunst hypridle hyprland hyprlock hyprpicker hyprpolkitagent hyprshot kitty kvant
 
 此外，还有一些与GNOME共用的包，如`gdm  nautilus`等（若不与GNOME共存，换成其他的），也包括一些通用的软件，如Fcitx 5等。
 
-我自己的配置文件放在[GitHub](https://github.com/constant-e/my-hyprland-dotfiles)了。
+我自己的配置文件放在[GitHub](https://github.com/a2559fb/my-hyprland-dotfiles)了。
 
 关于高分辨率，Hyprland已经将Wayland处理得很好，对于XWayland（如微信，WPS，Steam等），建议禁用缩放，并设置字体DPI（Xft.dpi），详见我的配置文件
 

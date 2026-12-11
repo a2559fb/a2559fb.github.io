@@ -3,7 +3,7 @@
 layout: home
 
 hero:
-  name: "constant-e的个人网站"
+  name: "a2559fb的个人网站"
   tagline: 欢迎！
   actions:
     - theme: alt
@@ -11,9 +11,9 @@ hero:
       link: /blogs
     - theme: alt
       text: CEMCL - MC启动器
-      link: https://constant-e.github.io/CEMCL
+      link: https://a2559fb.github.io/CEMCL
     - theme: alt
-      text: 关于constant-e
+      text: 关于a2559fb
       link: /about
 
 features:
