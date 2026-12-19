@@ -4,5 +4,5 @@
 ## 章节列表
 1. [Android篇](/blogs/android/)
 2. [Linux篇](/blogs/linux/)
-3. [游戏篇](/blogs/games)
+3. [游戏篇](/blogs/games/)
 4. [杂项](/blogs/others/)
