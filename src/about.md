@@ -7,7 +7,7 @@
 3. [mayfly_gsi_tweaks](https://github.com/a2559fb/mayfly_gsi_tweaks)：（已停更）Xiaomi 12S (mayfly)的类原生GSI优化模块和教程。
 
 ## 一些实用的工具
-1. [tier-list](https://github.com/a2559fb/tier-list)：hoyo tier list maker，已经部署到[GitHub Pages](/tier-list)
+1. [tier-list](https://github.com/a2559fb/tier-list)：hoyo tier list maker，已经部署到[GitHub Pages](https://a2559fb.github.io/tier-list)
 2. [latex-math-exam-template](https://github.com/a2559fb/latex-math-exam-template)：LaTeX中文数学试卷模板，版式参考北京市（海淀区）高中数学试卷 
 3. [api-proxy](https://github.com/a2559fb/api-proxy)：自用WorkBuddy + Qoder聚合反代
 4. [pi-ustc-subscription](https://github.com/a2559fb/pi-ustc-subscription)：自用，把中科大「词元计划」封装成Pi的订阅provider
