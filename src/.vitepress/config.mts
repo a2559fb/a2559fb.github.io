@@ -111,9 +111,8 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '主页', link: '/' },
-      { text: '个人博客', link: '/blogs', activeMatch: '/blogs/' },
-      { text: 'CEMCL', link: 'https://a2559fb.github.io/CEMCL' },
-      { text: 'MC服务器', link: 'https://a2559fb.github.io/mcserver' },
+      { text: '博客', link: '/blogs', activeMatch: '/blogs/' },
+      { text: '项目', link: '/projects' },
       { text: '关于', link: '/about' }
     ],
 

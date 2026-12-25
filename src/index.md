@@ -7,11 +7,11 @@ hero:
   tagline: 欢迎！
   actions:
     - theme: alt
-      text: 个人博客
+      text: 博客
       link: /blogs
     - theme: alt
-      text: CEMCL - MC启动器
-      link: https://a2559fb.github.io/CEMCL
+      text: 项目
+      link: /projects
     - theme: alt
       text: 关于a2559fb
       link: /about
